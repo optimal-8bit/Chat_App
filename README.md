@@ -16,6 +16,7 @@ N: NodeJS
 - Central request module
 - Chat UI
 - Profile UI
+- setup material UI
 
 # To-Do (backend)
 - basic routers
