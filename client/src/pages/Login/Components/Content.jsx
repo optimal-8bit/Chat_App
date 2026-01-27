@@ -10,27 +10,27 @@ import Typography from '@mui/material/Typography';
 const items = [
   {
     // icon: <SettingsSuggestRoundedIcon sx={{ color: 'text.secondary' }} />,
-    title: 'Adaptable performance',
+    title: '⚡ Real-time Performance',
     description:
-      'Our product effortlessly adjusts to your needs, boosting efficiency and simplifying your tasks.',
+      'Experience lightning-fast messaging with real-time updates that keep conversations smooth, responsive, and delay-free.',
   },
   {
     // icon: <ConstructionRoundedIcon sx={{ color: 'text.secondary' }} />,
-    title: 'Built to last',
+    title: '🔒 Secure & Reliable',
     description:
-      'Experience unmatched durability that goes above and beyond with lasting investment.',
+      'Your chats are protected with strong security and reliable infrastructure, ensuring privacy and stability you can trust.',
   },
   {
     // icon: <ThumbUpAltRoundedIcon sx={{ color: 'text.secondary' }} />,
-    title: 'Great user experience',
+    title: '🎨 Intuitive User Experience',
     description:
-      'Integrate our product into your routine with an intuitive and easy-to-use interface.',
+      'Enjoy a clean, modern interface designed for simplicity—easy navigation, minimal distractions, and a seamless chat flow.',
   },
   {
     // icon: <AutoFixHighRoundedIcon sx={{ color: 'text.secondary' }} />,
-    title: 'Innovative functionality',
+    title: '🚀 Smart & Scalable Features',
     description:
-      'Stay ahead with features that set new standards, addressing your evolving needs better than the rest.',
+      'From message status and typing indicators to future-ready enhancements, the app grows with your needs and scales effortlessly.',
   },
 ];
 
@@ -46,7 +46,7 @@ export default function Content() {
         <Stack key={index} direction="row" sx={{ gap: 2 }}>
           {item.icon}
           <div>
-            <Typography gutterBottom sx={{ fontWeight: 'medium' }}>
+            <Typography gutterBottom sx={{ fontWeight: 'bold',  }}>
               {item.title}
             </Typography>
             <Typography variant="body2" sx={{ color: 'text.secondary' }}>

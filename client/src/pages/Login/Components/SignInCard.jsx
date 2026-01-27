@@ -11,13 +11,13 @@ import Link from '@mui/material/Link';
 import TextField from '@mui/material/TextField';
 import Typography from '@mui/material/Typography';
 import { styled } from '@mui/material/styles';
-// import ForgotPassword from './ForgotPassword';
-// import { GoogleIcon, FacebookIcon, SitemarkIcon } from './CustomIcons';
+
 
 const Card = styled(MuiCard)(({ theme }) => ({
   display: 'flex',
   flexDirection: 'column',
   alignSelf: 'center',
+  borderRadius : '30px',
   width: '100%',
   padding: theme.spacing(4),
   gap: theme.spacing(2),
@@ -94,9 +94,9 @@ export default function SignInCard() {
       <Typography
         component="h1"
         variant="h4"
-        sx={{ width: '100%', fontSize: 'clamp(2rem, 10vw, 2.15rem)' }}
+        sx={{ width: '100%', fontSize: 'clamp(2rem, 10vw, 2.15rem)', display:'flex', alignItems:'center', justifyContent:'center', fontWeight: '600',  }}
       >
-        Sign in
+        Sign In
       </Typography>
       <Box
         component="form"
