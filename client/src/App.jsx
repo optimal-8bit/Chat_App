@@ -1,10 +1,12 @@
-import Register from "./pages/register"
+import { useState } from 'react'
+import{Button, ButtonBase} from "@mui/material"
+import Login from './pages/Login';
 
 function App() {
 
   return (
     <>
-      <Register></Register>
+    <Login/>
     </>
   )
 }
